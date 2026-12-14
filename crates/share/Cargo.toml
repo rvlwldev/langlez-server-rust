@@ -1,0 +1,28 @@
+[package]
+name = "langlez-share"
+description = "도메인이 함께 쓰는 기반: 웹 에러·i18n, 인증, DB, 이벤트 버스, 설정"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+langlez-contracts.workspace = true
+anyhow.workspace = true
+axum.workspace = true
+chrono.workspace = true
+jsonwebtoken.workspace = true
+reqwest.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sqlx.workspace = true
+thiserror.workspace = true
+tokio.workspace = true
+tower-http.workspace = true
+tracing.workspace = true
+uuid.workspace = true
+
+[dev-dependencies]
+langlez-test-support.workspace = true
+
+[lints]
+workspace = true

@@ -1,0 +1,31 @@
+[package]
+name = "langlez-user"
+description = "회원 도메인(Kotlin member): 계정, 탈퇴·보관, 동의, 접속 상태, 정지, 프리미엄"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+langlez-contracts.workspace = true
+langlez-share.workspace = true
+anyhow.workspace = true
+axum.workspace = true
+chrono.workspace = true
+reqwest.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sqlx.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+uuid.workspace = true
+
+[dev-dependencies]
+langlez-test-support.workspace = true
+
+# 컨테이너를 한 번만 띄우고 모든 테스트가 함께 쓰도록 libtest-mimic 하네스를 쓴다
+[[test]]
+name = "api"
+harness = false
+
+[lints]
+workspace = true

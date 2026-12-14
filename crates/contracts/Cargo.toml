@@ -1,0 +1,17 @@
+[package]
+name = "langlez-contracts"
+description = "도메인 사이 이벤트 계약(타입만)"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+chrono.workspace = true
+serde.workspace = true
+uuid.workspace = true
+
+[dev-dependencies]
+serde_json.workspace = true
+
+[lints]
+workspace = true
